@@ -4,3 +4,4 @@ urllib3==1.26.15
 pydantic==1.10.8
 # Connection safeguard added for client
 # Feature: Metadata extraction module
+# Architecture v2 overhauls storage

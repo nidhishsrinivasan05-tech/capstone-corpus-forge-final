@@ -1,0 +1,15 @@
+{
+  "name": "capstone-corpus-forge",
+  "version": "1.0.0",
+  "description": "Capstone Corpus Forge Final Project",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/commit-analyzer": "^14.0.0-beta.5",
+    "@semantic-release/git": "^11.0.1",
+    "@semantic-release/github": "^12.0.11",
+    "@semantic-release/release-notes-generator": "^15.0.0-beta.4",
+    "semantic-release": "^26.0.1"
+  }
+}

@@ -1,3 +1,11 @@
+# [2.0.0](https://github.com/nidhishsrinivasan05-tech/capstone-corpus-forge-final/compare/v1.1.0...v2.0.0) (2026-11-30)
+
+* feat!: redesign corpus pipeline architecture ([36fbc6f](https://github.com/nidhishsrinivasan05-tech/capstone-corpus-forge-final/commit/36fbc6f9a8ce69640599776e909e70360a356d82))
+
+### BREAKING CHANGES
+
+* overhaul corpus pipeline interface and drop legacy storage engine
+
 # [1.1.0](https://github.com/nidhishsrinivasan05-tech/capstone-corpus-forge-final/compare/v1.0.1...v1.1.0) (2026-11-30)
 
 ### Features

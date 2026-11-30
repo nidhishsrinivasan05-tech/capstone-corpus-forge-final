@@ -3,3 +3,4 @@ requests==2.28.0
 urllib3==1.26.15
 pydantic==1.10.8
 # Connection safeguard added for client
+# Feature: Metadata extraction module

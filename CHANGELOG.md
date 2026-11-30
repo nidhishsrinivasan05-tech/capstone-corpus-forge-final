@@ -1,3 +1,9 @@
+# [1.1.0](https://github.com/nidhishsrinivasan05-tech/capstone-corpus-forge-final/compare/v1.0.1...v1.1.0) (2026-11-30)
+
+### Features
+
+* add automated metadata extraction service ([960698b](https://github.com/nidhishsrinivasan05-tech/capstone-corpus-forge-final/commit/960698b9144ecdb5ada7acc523ba9867d7c54698))
+
 ## [1.0.1](https://github.com/nidhishsrinivasan05-tech/capstone-corpus-forge-final/compare/v1.0.0...v1.0.1) (2026-11-30)
 
 ### Bug Fixes
